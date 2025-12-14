@@ -1,1 +1,12 @@
-# healthcare-simulator
+Introduction:
+My project, titled Healthcare Pricing Simulator, is an interactive web application that’s designed to model how changes in hospital procedure prices affect patient demand, total revenue, and profit margins. Inspired by the context taught within EC10A – another class I am taking this semester – I’ve come to realize that in healthcare markets – where consumers do not always behave like buyers in traditional markets – understanding elasticity, price sensitivity, and revenue trade-offs become extremely important. This tool provides students, administrators, and analysts with a clear and intuitive way to explore these dynamics. The platform offers real-time calculations, scenario modeling, and AI-generated explanations to help users interpret the economic implications of pricing decisions.
+
+The project uses Flask as the backend framework, JavaScript for client-side interaction, Bootstrap for UI formatting, and Chart.js for visualization. It also integrates the OpenAI API to automatically generate written economic insights for scenario comparisons. This combination of features results in a modern, responsive, and educational application that feels both professional and user-friendly.
+
+Application:
+The simulator allows the user to choose a medical procedure (e.g. MRI, X-ray, Ultrasound, and Blood Test) and adjust two key variables: price and elasticity. The app recalculates expected changes in patient volume and hospital revenue using standard elasticity formulas. These updated calculations are displayed immediately, alongside a set of dashboard cards that summarize revenue, margin, volume, and elasticity in a clean layout.
+
+A Scenario Comparison mode automatically models three pricing options – Low, Base, and High – allowing the user to compare outcomes across multiples strategies. The application then displays a bar chart comparing revenue across these scenarios and, uniquely, produces a GPT-generated narrative explanation that interprets the results. This explanation helps users understand which pricing strategy appears most financially favorable, how consumers are behaving, and what tradeoffs may be involved.
+
+Installation & Setup:
+To run this project, you must install the necessary Python dependencies, namely Flask to serve the application and pandas to load the dataset. You must also configure your OpenAI API key as an environment variable so that the scenario explanation feature can work correctly. Once installed, running flask run will launch the local development server. No additional configuration is required.

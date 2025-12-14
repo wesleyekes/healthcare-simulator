@@ -1,0 +1,6 @@
+procedure,price,volume,cost,elasticity
+MRI,1000,500,600,-0.4
+CT Scan,750,800,400,-0.3
+X-ray,200,2000,50,-0.2
+Ultrasound,300,1200,150,-0.25
+Blood Test,100,5000,20,-0.1
